@@ -1,6 +1,6 @@
 # Ledger API
 
-A small Spring Boot REST API for recording account transactions with **idempotent writes**, built as a personal project to practice backend and API design.
+A small Spring Boot REST API for recording account transactions with **idempotent writes**, built as a personal project to practice backend and API design (CS 1331 Georgia Tech).
 
 ## Features
 - `POST /api/transactions` creates a credit or debit. Requires an `Idempotency-Key` header; retrying with the same key returns the original transaction (200) instead of creating a duplicate (201 on first create).
